@@ -12,5 +12,5 @@
     --red-500: hsl(3, 71%, 56%);
 
     --bg-body: linear-gradient(180deg, #ebf2fc 0%, #eef8f9 100%);
-    --bg-card:
+    --bg-card:var(--neutral-0);
 }
